@@ -20,3 +20,11 @@ Chilukuri Rishith Reddy
 Project Status
 
 First Basic Project 🥳
+
+Live Application
+
+"Open BTech College Selector" (https://mycollegeway.glide.page)
+
+Authentication
+
+Users must sign in to access the application.
