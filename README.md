@@ -28,3 +28,12 @@ Live Application
 Authentication
 
 Users must sign in to access the application.
+## Application Screenshots
+
+![College Search](<college searcing search bar.jpg>)
+
+![College Details](<details of a specified choosen college.jpg>)
+
+![List of Colleges](<list of collegs.jpg>)
+
+![Secure Sign In](<secure sign in option.jpg>)
