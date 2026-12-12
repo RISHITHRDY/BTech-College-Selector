@@ -1,2 +1,22 @@
-# BTech-College-Selector
-A simple app that helps B.Tech students explore and choose engineering colleges based on their preferences, built using Glide and Google Sheets.
+BTech College Selector
+
+About the Project
+
+BTech College Selector is my first beginner-level project. It is designed to help B.Tech students explore and choose engineering colleges based on their preferences.
+
+Technologies Used
+
+- Glide
+- Google Sheets
+
+Project Purpose
+
+To make the college selection process easier for engineering students.
+
+Developer
+
+Chilukuri Rishith Reddy
+
+Project Status
+
+First Basic Project 🥳
