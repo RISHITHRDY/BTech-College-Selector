@@ -30,7 +30,6 @@ Authentication
 Users must sign in to access the application.
 ## Application Screenshots
 
-![College Search](<college searcing search bar.jpg>)
 
 ![College Details](<details of a specified choosen college.jpg>)
 
